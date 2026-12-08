@@ -1,5 +1,9 @@
 ## Working Style
 
+### VeSKi workspace
+
+For VeSKi work, use the existing repository folders under `C:\Users\mwehle\Documents\_P\dev`. Ask the user before creating or using a separate Git worktree or clone.
+
 ### KISS and YAGNI
 
 KISS and YAGNI are high values in this workspace.
